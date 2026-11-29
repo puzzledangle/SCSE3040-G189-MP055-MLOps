@@ -96,3 +96,20 @@ Deploy the 4-replica service to Kubernetes:
 kubectl apply -f k8s/deployment.yaml
 kubectl apply -f k8s/service.yaml
 ```
+
+### 10. Drift Monitoring & Retraining (Stage 4)
+Run PSI data drift and slice performance audit:
+```bash
+python -m src.mp055.drift
+```
+
+Execute retraining, evaluate the 12% promotion rule, and update `@champion`:
+```bash
+python -m src.mp055.retrain
+```
+
+### 11. Final Holdout Predictions (Stage 4)
+Generate official predictions on `data/raw/holdout_features.csv`:
+```bash
+python -m src.mp055.predict_holdout
+```
