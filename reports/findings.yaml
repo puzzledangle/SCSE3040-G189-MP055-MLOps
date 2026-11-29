@@ -33,21 +33,21 @@ tracking:
   experiment_name: mp055-tea-yield
   best_run_id: cef477f1419c4428a728900545dd8456
   registered_model_name: mp055-model
-  champion_version: 1
+  champion_version: 2
 monitoring:
   psi:
-    worker_exp_yr: null
-    rain_mm_week: null
-    slope_deg: null
-    temp_c: null
-    bush_age_yr: null
-    hours_worked: null
-  most_drifted_feature: null
+    worker_exp_yr: 0.039
+    rain_mm_week: 0.1185
+    slope_deg: 0.0227
+    temp_c: 0.0155
+    bush_age_yr: 4.4618
+    hours_worked: 0.0772
+  most_drifted_feature: bush_age_yr
   mae_by_group:
-    Upper Garden: null
-    Lower Garden: null
-    River Side: null
-  worst_served_group: null
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+    Upper Garden: 2.3918
+    Lower Garden: 2.3502
+    River Side: 6.0064
+  worst_served_group: River Side
+  mae_v1_on_check: 4.4701
+  mae_v2_on_check: 3.6545
+  decision: promote
